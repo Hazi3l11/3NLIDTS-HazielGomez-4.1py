@@ -1,0 +1,7 @@
+Nombres: haziek
+Apellidos: gomez
+Edad: 19 años
+Estatura: 1.7 m
+Teléfono: 961234567
+Género: Hombre
+
